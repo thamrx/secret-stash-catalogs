@@ -836,6 +836,7 @@
    "content_id": "IV0000-RHYM00211_00-RHYTHMTEST000211",
    "info": {
     "name": "Homebrew Mania",
+    "cover_url": "https://raw.githubusercontent.com/thamrx/secret-stash-catalogs/main/assets/homebrew-mania/cover.png",
     "description": "A rhythm game for PS4 with solo, two-player, Doubles and Workout modes, USB dance pad support and GrooveStats integration. Download and install new content from inside the game.",
     "publisher": "ryonsagain",
     "genres": [
