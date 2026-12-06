@@ -832,6 +832,33 @@
     }
    ]
   },
+  "RHYM00211": {
+   "content_id": "IV0000-RHYM00211_00-RHYTHMTEST000211",
+   "info": {
+    "name": "Homebrew Mania",
+    "description": "A rhythm game for PS4 with solo and two-player modes, Doubles, Workout and GrooveStats integration.",
+    "publisher": "ryonsagain",
+    "genres": [
+     "Rhythm"
+    ],
+    "type": "app"
+   },
+   "game": [
+    {
+     "version": "01.65",
+     "size": 100204544,
+     "sources": [
+      {
+       "access": "direct",
+       "urls": [
+        "https://github.com/ryonsagain/Homebrew-Mania/releases/download/v1.65/Homebrew_Mania_0211.pkg"
+       ]
+      }
+     ],
+     "sha256": "3d2f9240e0a1553de9f0cb68aa8388bf35236ee6240da8bc7de82244793da614"
+    }
+   ]
+  },
   "RMTC00001": {
    "content_id": "IV0001-RMTC00001_00-RMTC000010200600",
    "info": {
