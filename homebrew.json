@@ -832,6 +832,34 @@
     }
    ]
   },
+  "RHYM00211": {
+   "content_id": "IV0000-RHYM00211_00-RHYTHMTEST000211",
+   "info": {
+    "name": "Homebrew Mania",
+    "cover_url": "https://raw.githubusercontent.com/thamrx/secret-stash-catalogs/main/assets/homebrew-mania/cover.png",
+    "description": "A rhythm game for PS4 with solo, two-player, Doubles and Workout modes, USB dance pad support and GrooveStats integration. Download and install new content from inside the game.",
+    "publisher": "ryonsagain",
+    "genres": [
+     "Rhythm"
+    ],
+    "type": "game"
+   },
+   "game": [
+    {
+     "version": "01.65",
+     "size": 100204544,
+     "sources": [
+      {
+       "access": "direct",
+       "urls": [
+        "https://github.com/ryonsagain/Homebrew-Mania/releases/download/v1.65/Homebrew_Mania_0211.pkg"
+       ]
+      }
+     ],
+     "sha256": "3d2f9240e0a1553de9f0cb68aa8388bf35236ee6240da8bc7de82244793da614"
+    }
+   ]
+  },
   "RMTC00001": {
    "content_id": "IV0001-RMTC00001_00-RMTC000010200600",
    "info": {
